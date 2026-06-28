@@ -1,4 +1,4 @@
-import TaskList from "./TaskList";
+import TaskList from "./taskList";
 function TaskSection({ tasks, filter, setFilter,deleteTask,setEditingTask,setShowForm}) {
   const filteredTasks =
     filter === "All"

@@ -5,7 +5,7 @@ A full-stack Task Tracker web application built using the MERN stack (MongoDB, E
 ## 🚀 Live Demo
 
 - Frontend: https://your-frontend-url.vercel.app
-- Backend API: https://your-backend-url.onrender.com
+- Backend API: https://task-tracker-production-c88b.up.railway.app
 
 ## 📂 GitHub Repository
 
@@ -50,42 +50,26 @@ https://github.com/pilliprashant/task-tracker
 
 ---
 
-## 📸 Screenshots
-
-### Dashboard
-
-(Add screenshot here)
-
-### Create Task
-
-(Add screenshot here)
-
-### Edit Task
-
-(Add screenshot here)
-
----
-
 ## 📁 Project Structure
 
-```text
 task-tracker
 │
 ├── frontend
-│   ├── src
-│   │   ├── components
-│   │   ├── services
-│   │   └── App.jsx
-│   └── package.json
+│ ├── src
+│ │ ├── components
+│ │ ├── services
+│ │ └── App.jsx
+│ └── package.json
 │
 ├── server
-│   ├── controllers
-│   ├── models
-│   ├── routes
-│   └── index.js
+│ ├── controllers
+│ ├── models
+│ ├── routes
+│ └── index.js
 │
 └── README.md
-```
+
+````
 
 ---
 
@@ -96,7 +80,7 @@ task-tracker
 ```bash
 git clone https://github.com/pilliprashant/task-tracker.git
 cd task-tracker
-```
+````
 
 ### Backend Setup
 
