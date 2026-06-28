@@ -4,7 +4,7 @@ A full-stack Task Tracker web application built using the MERN stack (MongoDB, E
 
 ## 🚀 Live Demo
 
-- Frontend: https://your-frontend-url.vercel.app
+- Frontend: https://task-tracker-tau-lovat.vercel.app/
 - Backend API: https://task-tracker-production-c88b.up.railway.app
 
 ## 📂 GitHub Repository
